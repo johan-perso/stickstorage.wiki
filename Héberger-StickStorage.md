@@ -1,12 +1,10 @@
-TODO : insérer les hyperlien vers les autres pages du wiki
-
 ## Essayer sur Stackblitz
 
 [![Open in Stackblitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/johan-perso/stickstorage)
 
 ## Héberger sur Vercel
 
-> Ce guide vous permet d'héberger StickStorage sur [Vercel](https://vercel.com) à l'aide de GitHub, vous pouvez voir les avantages et inconvénients dans le [comparatif](). Noter que les instructions pour créer un compte Vercel et GitHub ne sont pas incluses dans ce guide.
+> Ce guide vous permet d'héberger StickStorage sur [Vercel](https://vercel.com) à l'aide de GitHub, vous pouvez voir les avantages et inconvénients dans le [comparatif](https://github.com/johan-perso/stickstorage/wiki/Comparatif-d'h%C3%A9bergement#h%C3%A9bergement-du-serveur-web). Noter que les instructions pour créer un compte Vercel et GitHub ne sont pas incluses dans ce guide.
 
 > Exemple d'instance StickStorage hébergé sur Vercel : [storage.johanstickman.com](https://storage.johanstickman.com/storage/un_pdf)
 
@@ -18,7 +16,7 @@ TODO : insérer les hyperlien vers les autres pages du wiki
 2. Depuis ici, vous pouvez ajouter un nom et une description au repo que vous allez créer. Nous vous conseillons également de le rendre privé, surtout si vous comptez héberger les fichiers localement (même si utiliser Firebase reste à priori meilleur ptdr)
 ![Modifer les infos](https://firebasestorage.googleapis.com/v0/b/storage-bf183.appspot.com/o/stickstorage-illustrations%2FvercelHost%2FeditInfo.png?alt=media)
 
-3. Patienter quelques instants pendant que votre repo se génère, vous pourrez ensuite modifier le fichier de [configuration]().
+3. Patienter quelques instants pendant que votre repo se génère, vous pourrez ensuite modifier le fichier de [configuration](https://github.com/johan-perso/stickstorage/wiki/Configuration).
 
 4. Rendez-vous maintenant sur [Vercel](https://vercel.com/new) pour créer un nouveau projet à partir de votre repo
 ![Modifer les infos](https://firebasestorage.googleapis.com/v0/b/storage-bf183.appspot.com/o/stickstorage-illustrations%2FvercelHost%2FnewVercelProject.jpg?alt=media)
@@ -38,7 +36,7 @@ TODO : insérer les hyperlien vers les autres pages du wiki
 1. Dans un terminal, exécuter la commande `git clone https://github.com/johan-perso/stickstorage.git` pour télécharger tous les fichiers du serveur web.
 2. Rendez-vous dans le dossier avec `cd stickstorage`
 3. Installer les dépendances avec `npm install`
-4. Vous pouvez maintenant modifier la [configuration]().
+4. Vous pouvez maintenant modifier la [configuration](https://github.com/johan-perso/stickstorage/wiki/Configuration).
 5. Il vous reste qu'à configurer les redirections de port pour que le serveur web puisse être accessible par tout le monde.
 
 Si vous souhaitez démarrer le serveur temporairement, vous n'avez qu'à utiliser la commande `node index.js`. Pour une utilisation en production, il est conseillé d'utiliser un outil tel que [PM2](https://npmjs.com/package/pm2) :
