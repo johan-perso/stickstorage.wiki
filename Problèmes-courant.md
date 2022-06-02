@@ -1,5 +1,3 @@
-TODO : insérer les hyperlien vers les autres pages du wiki
-
 ## `node: command not found` / `npm: command not found`
 
 Si vous tentez d'héberger StickStorage sur votre propre appareil, ou via un VPS, vous devez avoir [NodeJS](https://nodejs.org/fr/download) d'installé (celui-ci inclut `npm`).
