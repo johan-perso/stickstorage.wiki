@@ -1,6 +1,3 @@
-TODO: mettre des hyperlien vers les pages du wiki
-
-
 ## Hébergement des fichiers
 
 | Nom | [Firebase](https://github.com/johan-perso/stickstorage/wiki/M%C3%A9thode-d'h%C3%A9bergement-des-fichiers#firebase) | [Supabase](https://github.com/johan-perso/stickstorage/wiki/M%C3%A9thode-d'h%C3%A9bergement-des-fichiers#supabase) | Local |
