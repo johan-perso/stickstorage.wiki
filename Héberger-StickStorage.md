@@ -8,26 +8,26 @@
 
 > Exemple d'instance StickStorage hébergé sur Vercel : [storage.johanstickman.com](https://storage.johanstickman.com/storage/un_pdf)
 
-> Remarque : Pour les serveurs web, Vercel utilise les serverless function. Le but est d'allumer un serveur uniquement dans le but de servir une requête, puis de l'éteindre automatiquement après. Le temps requis pour démarrer le serveur reste néamoins plutôt rapide.
+> Remarque : Pour les serveurs web, Vercel utilise les serverless function. Le but est d'allumer un serveur uniquement pour servir une requête, puis de l'éteindre automatiquement après. Le temps requis pour démarrer le serveur reste néanmoins plutôt rapide.
 
 1. Rendez-vous sur le [GitHub](https://github.com/johan-perso/stickstorage) de StickStorage et cliquer sur le bouton vert "Use this template".
 ![Créer un repo](https://firebasestorage.googleapis.com/v0/b/storage-bf183.appspot.com/o/stickstorage-illustrations%2FvercelHost%2FuseTemplate.png?alt=media)
 
 2. Depuis ici, vous pouvez ajouter un nom et une description au repo que vous allez créer. Nous vous conseillons également de le rendre privé, surtout si vous comptez héberger les fichiers localement (même si utiliser Firebase reste à priori meilleur ptdr)
-![Modifer les infos](https://firebasestorage.googleapis.com/v0/b/storage-bf183.appspot.com/o/stickstorage-illustrations%2FvercelHost%2FeditInfo.png?alt=media)
+![Modifier les infos](https://firebasestorage.googleapis.com/v0/b/storage-bf183.appspot.com/o/stickstorage-illustrations%2FvercelHost%2FeditInfo.png?alt=media)
 
 3. Patienter quelques instants pendant que votre repo se génère, vous pourrez ensuite modifier le fichier de [configuration](https://github.com/johan-perso/stickstorage/wiki/Configuration).
 
 4. Rendez-vous maintenant sur [Vercel](https://vercel.com/new) pour créer un nouveau projet à partir de votre repo
-![Modifer les infos](https://firebasestorage.googleapis.com/v0/b/storage-bf183.appspot.com/o/stickstorage-illustrations%2FvercelHost%2FnewVercelProject.jpg?alt=media)
+![Modifier les infos](https://firebasestorage.googleapis.com/v0/b/storage-bf183.appspot.com/o/stickstorage-illustrations%2FvercelHost%2FnewVercelProject.jpg?alt=media)
 
 5. Ne modifier aucune option (appart le nom si vous voulez vraiment), puis cliquer sur "Deploy".
 
-> Votre propre instance devrait être déployé sur Vercel, pour effectuer des modifications sur les fichiers vous n'aurez qu'à les effectuer depuis GitHub puisque Vercel détectera les changements.
+> Votre propre instance devrait être déployée sur Vercel, pour effectuer des modifications sur les fichiers vous n'aurez qu'à les effectuer depuis GitHub puisque Vercel détectera les changements.
 
 ## Héberger localement
 
-> Ce guide vous permet d'héberger StickStorage sur votre propre appareil, vous pouvez voir les avantages et inconvénients dans le [comparatif](). Ces instructions ont été faite pour Linux mais peuvent fonctionner sous Windows.
+> Ce guide vous permet d'héberger StickStorage sur votre propre appareil, vous pouvez voir les avantages et inconvénients dans le [comparatif](). Ces instructions ont été faites pour Linux mais peuvent fonctionner sous Windows.
 
 > Pour cette méthode vous aurez besoin d'installer : 
 > * NPM et NodeJS v14 ou plus récent
