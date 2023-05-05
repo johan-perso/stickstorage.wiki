@@ -62,4 +62,4 @@ Dans le cas où vous n'avez pas accès à un terminal (exemple : Vercel), vous d
 ![Installer Supabase](https://firebasestorage.googleapis.com/v0/b/storage-bf183.appspot.com/o/stickstorage-illustrations%2Fsupabase%2FaddDependencie.jpg?alt=media)
 
 
-> Si cette page ne vous a pas aidé à résoudre un de vos problèmes, vous pouver créer une [issue](https://github.com/johan-perso/stickstorage/issues), ou [me contacter](https://contact.johanstickman.com).
+> Si cette page ne vous a pas aidé à résoudre un de vos problèmes, vous pouver créer une [issue](https://github.com/johan-perso/stickstorage/issues), ou [me contacter](https://contact.johanstick.me).
