@@ -20,7 +20,7 @@ Permet de modifier l'URL de base utilisé par le serveur web, utile si le serveu
 
 Exemple : si l'URL "https://johan-stickman.is-a.dev/storage" permet d'accéder à StickStorage, la valeur `baseUrl` de la configuration devrait être défini sur `/storage`.
 
-Autre exemple : si l'URL "https://storage.johanstickman.com" permet d'accéder à StickStorage, la valeur `baseUrl` de la configuration devrait être défini sur `/`.
+Autre exemple : si l'URL "https://storage.johanstick.fr" permet d'accéder à StickStorage, la valeur `baseUrl` de la configuration devrait être défini sur `/`.
 
 #### showReadme
 
@@ -68,7 +68,7 @@ Permet de bloquer une ou plusieurs IP, celle-ci n'aura accès à aucun élément
 
 Permet d'autoriser une ou plusieurs adresses IP. Dans le cas où un élément fait partie de la liste, toutes les adresses qui ne sont pas dans cette même liste seront automatiquement bloqués.
 
-> Pour obtenir votre propre IP, vous pouvez accéder à l'endpoint `/ip`, exemple : [storage.johanstickman.com/ip](https://storage.johanstickman.com/ip)
+> Pour obtenir votre propre IP, vous pouvez accéder à l'endpoint `/ip`, exemple : [storage.johanstick.fr/ip](https://storage.johanstick.fr/ip)
 
 #### downloadFolder
 
@@ -83,7 +83,7 @@ Permet d'activer ou désactiver la possibilité de télécharger tous les fichie
 > Type : `array`\
 > Choix : liste d'objet avec les valeurs `name` et `url`
 
-Permet d'ajouter une liste de liens considérée comme "archive", qui seront accessibles en allant vers `/archive`. Ceci ne modifie en aucun cas la liste des fichiers/dossiers. [Exemple](https://storage.johanstickman.com/archive).
+Permet d'ajouter une liste de liens considérée comme "archive", qui seront accessibles en allant vers `/archive`. Ceci ne modifie en aucun cas la liste des fichiers/dossiers. [Exemple](https://storage.johanstick.fr/archive).
 
 Valeur par défaut :
 ```json
@@ -104,7 +104,7 @@ Valeur par défaut :
 > Type : `array`\
 > Choix : liste d'objet avec les valeurs `name` et `password`
 
-Permet de protéger une liste de dossiers (et fichiers s'ils sont hébergés localement) par un mot de passe. [Exemple](https://storage.johanstickman.com/storage/mon-chat), mot de passe : `ErkLesNyanCats`.
+Permet de protéger une liste de dossiers (et fichiers s'ils sont hébergés localement) par un mot de passe. [Exemple](https://storage.johanstick.fr/storage/mon-chat), mot de passe : `ErkLesNyanCats`.
 
 Valeur par défaut :
 ```json
